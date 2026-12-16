@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — Dependency updates
+
+- Use dnspython 2.9.2 on Python 3.11 and newer. Python 3.10 uses 2.8.0 for compatibility. Upgrade to Python 3.11 or newer for the latest dnspython security fixes.
+
 ## 1.0.0 — First release
 
 - PowerDNS Recursor Lua DNS hook plus a loopback-only asynchronous Python bridge that applies Blockinator `/api/v1/decision` policy, with NXDOMAIN, REFUSED, NODATA and zero-address responses.
